@@ -1,0 +1,380 @@
+/* TASK 1 */
+
+ nav {
+      background: linear-gradient(90deg, #4CAF50, #2E8B57);
+      padding: 10px 20px;
+    }
+
+    /* Flex layout */
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display:flex;
+      gap: 20px;
+    }
+  .nav-links li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: #FFD700;
+    }
+
+    /* Responsive: stack links on small screens */
+    @media (max-width: 600px) {
+      .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+    }
+
+    /* TASK 2 */
+    .container{
+        background:linear-gradient(10deg,rgb(82, 82, 229),skyblue);
+        padding: 50px;
+        margin: 30px;
+    }
+     .login-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #1e67ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+ button:hover {
+      background: #1654cc;
+    }
+
+/* TASK 3 */
+
+.gallery {
+      display: flex;
+      flex-wrap: wrap;             
+      justify-content: center;      
+      gap: 15px;                    
+    }
+
+    .gallery img {
+      width: 200px;                
+      height: 150px;                
+      object-fit: cover;            
+      border-radius: 8px;           
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);      
+    }
+
+    /* TASK 4 */
+    .container-card{
+        background: linear-gradient(255deg,pink,orange);
+        padding: 30px;
+        margin: 50px;
+    }
+     .card {
+      background: white;
+      padding: 60px;
+      border-radius: 10px;
+      text-align: center;
+    
+     
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 24px;
+    }
+    p {
+      margin: 0 0 20px;
+      color: #555;
+    }
+    .btn {
+      background: orangered;
+      color: white;
+      padding: 10px ;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* TASK 5 */
+    .pricing-table {
+  display: flex;
+  gap: 20px; /* space between cards */
+}
+
+.card1 {
+  background: #fff;
+  padding: 20px;
+  width: 250px;
+  text-align: center; /* center-align text */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card1:hover {
+  transform: translateY(-5px);
+}
+
+.card1 h2 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.price {
+  font-size: 1.8rem;
+  color: #333;
+  margin: 15px 0;
+}
+
+.card1 ul {
+  list-style: none;
+  margin: 15px 0;
+}
+.card ul li {
+  margin: 8px 0;
+}
+
+button {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #555;
+}
+
+/* Highlighted Card */
+.highlight {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+.highlight button {
+  background: #fff;
+  color: #2575fc;
+}
+
+.highlight button:hover {
+  background: #eee;
+}
+
+
+/* TASK 6 */
+
+.navbar {
+  display: flex;                    
+  justify-content: space-between;   
+  align-items: center;              
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe); 
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+
+ 
+}
+.logo img{
+  background-color:  none;
+
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;                        
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  transition: color 0.3s ease;       
+}
+
+.nav-links a:hover {
+  color: #ffeb3b;              
+}
+
+/* TASK 7 */
+
+.container {
+  display: flex;
+  gap: 30px;
+ 
+}
+
+/* Form Styling */
+.form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.form input:focus {
+  border-color: #6c63ff;
+}
+.form button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #6c63ff;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.form button:hover {
+  background: #574b90;
+  transform: scale(1.05);
+}
+
+/* TASK 8 */
+
+.contact-section {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  min-height: 400px;
+}
+
+/* Left side map */
+.map {
+  flex: 2;
+  border: 2px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+/* Right side form */
+.contact-form {
+  flex: 1;
+  border: 2px solid #ccc;
+  background-color: #eef2f7;
+  padding: 20px;
+}
+
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  padding: 12px;
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #005fa3;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
